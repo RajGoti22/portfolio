@@ -78,23 +78,52 @@ export default function About() {
 
         {/* Right bio */}
         <div className="about-body">
-          <p className="about-para about-para--lead reveal" style={{ '--delay': '80ms' }}>
-            I started in design, then learned to ship. That sequence matters
-            — it means I think about the user before writing code, knowing when{" "}
-            <em>a better interaction solves more than a better algorithm.</em>
-          </p>
+          <div className="about-lead-card reveal" style={{ '--delay': '80ms' }}>
+            <span className="about-card-eyebrow">Perspective</span>
+            <p className="about-para about-para--lead">
+              I started in UI/UX design, then learned to ship. That sequence matters
+              — it means I think about the user before writing code, knowing when{' '}
+              <em>a better interaction solves more than a better algorithm.</em>
+            </p>
+          </div>
 
-          <p className="about-para reveal" style={{ '--delay': '160ms' }}>
+          <p className="about-para about-para--body reveal" style={{ '--delay': '140ms' }}>
             Four years of B.Tech in IT gave me the core fundamentals, while internships
-            at Pixer Digital and Webito Infotech provided real production experience.
-            I've shipped AI travel planners, e-commerce platforms, and desktop SaaS
-            modules using React, TypeScript, MobX, and SQL.
+            at <strong>Pixer Digital</strong> and <strong>Webito Infotech</strong> gave me
+            real production experience. I&apos;ve built AI travel planners, e-commerce and
+            Shopify storefronts, and desktop SaaS modules using React, TypeScript, MobX,
+            and SQL.
           </p>
 
-          <p className="about-para about-para--muted reveal" style={{ '--delay': '240ms' }}>
-            I am looking for a full-time role where the codebase is treated like a product,
-            feedback loops are short, and teams focus on building great user experiences.
-          </p>
+          <div className="about-highlights reveal" style={{ '--delay': '200ms' }}>
+            <div className="about-highlight-card">
+              <span className="highlight-value">9.64</span>
+              <span className="highlight-label">B.Tech IT CGPA</span>
+              <span className="highlight-sub">Out of 10 · 2022–2026</span>
+            </div>
+            <div className="about-highlight-card">
+              <span className="highlight-value">3</span>
+              <span className="highlight-label">Internships &amp; Training</span>
+              <span className="highlight-sub">Pixer · Webito · BeetonZ</span>
+            </div>
+            <div className="about-highlight-card">
+              <span className="highlight-value">5</span>
+              <span className="highlight-label">Live Projects</span>
+              <span className="highlight-sub">AI · E-comm · Dining · Shopify · Café</span>
+            </div>
+          </div>
+
+          <div className="about-goal-card reveal" style={{ '--delay': '260ms' }}>
+            <div className="about-goal-header">
+              <span className="status-dot" />
+              <span className="about-goal-eyebrow">Next chapter · Open to roles</span>
+            </div>
+            <p className="about-para about-para--goal">
+              Looking for a full-time <em>Software Engineer</em> role where the
+              codebase is treated like a product, feedback loops are short, and teams
+              focus on building great user experiences.
+            </p>
+          </div>
         </div>
 
       </div>

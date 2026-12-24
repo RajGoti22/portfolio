@@ -4,7 +4,6 @@ export const contactInfo = {
   email: 'rajgoti0622@gmail.com',
   linkedin: 'https://linkedin.com/in/rajgoti',
   github: 'https://github.com/RajGoti22',
-  phone: '+919428110845',
   location: 'Surat, Gujarat, India',
   copyrightYear: '2026',
 };
@@ -40,11 +39,19 @@ export const projects = [
   },
   {
     num: '04',
-    type: '04 / Jewellery',
-    sector: 'JEWELLERY',
+    type: '04 / Shopify',
+    sector: 'SHOPIFY',
     title: 'Perth Jewel',
-    text: 'An Australian fine jewellery e-commerce brand featuring lab-grown diamonds, moissanite, engagement rings, and made-to-order collections.',
+    text: 'Shopify storefront for an Australian fine jewellery brand featuring made-to-order diamonds, moissanite, and engagement rings.',
     href: 'https://perthjewel.com.au/',
+  },
+  {
+    num: '05',
+    type: '05 / Café',
+    sector: 'CAFÉ',
+    title: 'Pakiki Cafe',
+    text: 'A responsive website for Pakiki Cafe, a café in Surat, Gujarat.',
+    href: 'https://pakikicafe.netlify.app/',
   },
 ];
 
@@ -53,7 +60,7 @@ export const experience = [
     period: 'Feb 2026 - Aug 2026',
     role: 'Full Stack Developer Intern',
     company: 'Pixer Digital - Surat',
-    skills: 'React.js, TypeScript, MobX, REST APIs, SQL, IPC',
+    skills: 'React.js, Next.js, TypeScript, MobX, REST APIs, SQL, IPC',
   },
   {
     period: 'Jun 2025 - Jul 2025',

@@ -6,7 +6,7 @@ export default function Skills() {
     <section className="section">
       <div className="skills">
         <div>
-          <div className="section-label">What I bring / 03</div>
+          <div className="section-label">What I bring / 04</div>
           <h2>A practical stack for building products end to end.</h2>
         </div>
         <div className="skill-list">

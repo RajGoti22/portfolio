@@ -11,7 +11,7 @@ export default function FAQ() {
     <section className="section">
       <div className="faq">
         <div className="reveal-left">
-          <div className="section-label">FAQ / 04</div>
+          <div className="section-label">FAQ / 05</div>
           <h2>The questions people ask most often.</h2>
         </div>
         <div className="questions">

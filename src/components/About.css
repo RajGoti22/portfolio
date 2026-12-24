@@ -128,18 +128,27 @@
 .about-resume-link {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  color: #777;
-  font-family: monospace;
-  font-size: 10px;
-  letter-spacing: 0.16em;
+  align-self: flex-start;
+  gap: 8px;
+  color: #d4d1cb;
+  font-family: var(--mono, monospace);
+  font-size: 11px;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   text-decoration: none;
-  transition: color 0.2s ease;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .about-resume-link:hover {
-  color: #fff;
+  color: #080808;
+  background: var(--lime, #d8ff4f);
+  border-color: var(--lime, #d8ff4f);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(216, 255, 79, 0.18);
 }
 
 /* CGPA badge card */
@@ -192,36 +201,171 @@
 
 /* ── Right bio body ── */
 .about-body {
-  padding-top: 10px;
-  max-width: 680px;
+  padding-top: 4px;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Subtle starting-point quote (quiet hierarchy) */
+.about-lead-card {
+  position: relative;
+  padding: 2px 0 2px 20px;
+  border: none;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.about-card-eyebrow {
+  display: inline-block;
+  color: #7e7b75;
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
 }
 
 .about-para {
-  font-size: clamp(16px, 1.35vw, 18px);
-  line-height: 1.6;
+  font-size: clamp(15.5px, 1.25vw, 17px);
+  line-height: 1.7;
   color: #c4c1ba;
-  margin: 0 0 24px;
+  margin: 0;
   font-weight: 400;
 }
 
-.about-para--lead {
+.about-para strong {
   color: #f3f1ed;
-  font-size: clamp(21px, 2.1vw, 26px);
-  line-height: 1.45;
-  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.about-para--lead {
+  color: #c9c6bf;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(18px, 1.6vw, 21px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.48;
+}
+
+.about-para--lead em {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: #f3f1ed;
 }
 
 .about-para em {
   font-family: Georgia, 'Times New Roman', serif;
   font-style: italic;
+  font-weight: 400;
+  color: var(--lime, #d8ff4f);
+}
+
+.about-para--body {
+  padding: 0 4px;
+  color: #b7b4ae;
+}
+
+/* Highlights bento row */
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.about-highlight-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.025);
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.about-highlight-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(216, 255, 79, 0.32);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.highlight-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(28px, 2.6vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
   color: #ffffff;
 }
 
-.about-para--muted {
-  color: #7c7974;
-  font-size: clamp(14px, 1vw, 15px);
-  line-height: 1.6;
-  margin-bottom: 0;
+.highlight-label {
+  color: #e4e1db;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.highlight-sub {
+  color: #87847e;
+  font-family: var(--mono, monospace);
+  font-size: 9.5px;
+  letter-spacing: 0.02em;
+  line-height: 1.45;
+}
+
+/* Primary spotlight card — Next chapter / Software Engineer role */
+.about-goal-card {
+  position: relative;
+  padding: 28px 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(216, 255, 79, 0.28);
+  border-left: 3px solid var(--lime, #d8ff4f);
+  background:
+    radial-gradient(circle at 90% 10%, rgba(216, 255, 79, 0.09), transparent 50%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(216, 255, 79, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.about-goal-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(216, 255, 79, 0.48);
+}
+
+.about-goal-header {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+}
+
+.about-goal-eyebrow {
+  color: var(--lime, #d8ff4f);
+  font-family: var(--mono, monospace);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.about-para--goal {
+  color: #f3f1ed;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(19px, 1.85vw, 23px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.42;
 }
 
 /* ====================================================
@@ -263,17 +407,33 @@
     font-size: 44px;
   }
 
+  .about-lead-card {
+    padding: 2px 0 2px 16px;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .about-highlight-card {
+    padding: 16px 18px;
+  }
+
+  .about-goal-card {
+    padding: 22px 20px;
+  }
+
   .about-para {
     font-size: 15px;
-    margin-bottom: 20px;
   }
 
   .about-para--lead {
-    font-size: 18px;
+    font-size: 17px;
   }
 
-  .about-para--muted {
-    font-size: 13px;
+  .about-para--goal {
+    font-size: 18px;
   }
 
   .about-resume-link {

@@ -7,8 +7,8 @@
   top: 0;
   left: 0;
   right: 0;
-  width: 100vw;       /* vw not % — always viewport width regardless of scroll */
-  max-width: 100vw;
+  width: 100%;
+  max-width: 100%;
   box-sizing: border-box;
   height: 80px;
   background: rgba(8, 8, 8, 0.72);
@@ -204,7 +204,7 @@
     top: 70px;
     left: 0;
     right: 0;
-    width: 100vw;
+    width: 100%;
     height: calc(100vh - 70px);
     background: #080808;
     padding: 32px 24px 44px;

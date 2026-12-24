@@ -3,10 +3,10 @@ import './Experience.css';
 
 export default function Experience() {
   return (
-    <section className="section experience" id="about">
+    <section className="section experience" id="experience">
       <div className="experience-layout">
         <div className="experience-copy reveal-left">
-          <div className="section-label">Experience / 05</div>
+          <div className="section-label">Experience / 03</div>
           <h2>
             The arc of how I <em>got here.</em>
           </h2>

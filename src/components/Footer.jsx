@@ -7,7 +7,7 @@ export default function Footer() {
       <div>
         <small>Index</small>
         <a href="#work">Work</a>
-        <a href="#about">About me</a>
+        <a href="#about-me">About me</a>
         <a href="#contact">Contact</a>
         <a href={resumeUrl} target="_blank" rel="noreferrer">
           Resume ↗
@@ -21,7 +21,6 @@ export default function Footer() {
         <a href={contactInfo.github} target="_blank" rel="noreferrer">
           GitHub ↗
         </a>
-        <a href={`tel:${contactInfo.phone}`}>Phone ↗</a>
       </div>
       <div>
         <small>Based in</small>
