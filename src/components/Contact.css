@@ -110,21 +110,24 @@
 }
 
 .contact-copy-btn {
-  background: transparent;
-  border: none;
-  color: #666460;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: #9a968f;
   cursor: pointer;
-  padding: 4px;
+  padding: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: color 0.2s ease, transform 0.2s ease;
+  transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
   flex-shrink: 0;
 }
 
 .contact-copy-btn:hover {
-  color: #ffffff;
-  transform: scale(1.15);
+  color: var(--lime, #d8ff4f);
+  border-color: rgba(216, 255, 79, 0.45);
+  background: rgba(216, 255, 79, 0.08);
+  transform: scale(1.06);
 }
 
 .contact-copied {
@@ -154,22 +157,22 @@
 .contact-talk-btn {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  background: #ffffff;
+  gap: 10px;
+  background: var(--white, #f3f1ed);
   color: #080808;
-  padding: 12px 24px;
+  padding: 14px 28px;
   border-radius: 999px;
   font-weight: 600;
   font-size: 14px;
   font-family: 'Space Grotesk', sans-serif;
   text-decoration: none;
-  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .contact-talk-btn:hover {
-  background: #f0f0f0;
+  background: var(--lime, #d8ff4f);
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 32px rgba(216, 255, 79, 0.25);
 }
 
 .contact-arrow {
@@ -213,19 +216,27 @@
 .contact-elsewhere-links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .contact-elsewhere-links a {
-  color: #aaa7a2;
-  font-size: 14px;
+  color: #c2bfb9;
+  font-size: 13px;
   text-decoration: none;
-  transition: color 0.2s ease;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.025);
+  transition: all 0.22s ease;
   letter-spacing: 0.02em;
 }
 
 .contact-elsewhere-links a:hover {
-  color: #ffffff;
+  color: var(--lime, #d8ff4f);
+  border-color: rgba(216, 255, 79, 0.4);
+  background: rgba(216, 255, 79, 0.06);
+  transform: translateY(-1px);
 }
 
 /* ====================================================

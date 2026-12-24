@@ -40,11 +40,11 @@ export const projects = [
   },
   {
     num: '04',
-    type: '04 / Full stack',
-    sector: 'FULL STACK',
-    title: 'API integrations',
-    text: 'Reliable data flows across REST APIs, authentication, state management, SQL, and MongoDB.',
-    href: '#contact',
+    type: '04 / Jewellery',
+    sector: 'JEWELLERY',
+    title: 'Perth Jewel',
+    text: 'An Australian fine jewellery e-commerce brand featuring lab-grown diamonds, moissanite, engagement rings, and made-to-order collections.',
+    href: 'https://perthjewel.com.au/',
   },
 ];
 

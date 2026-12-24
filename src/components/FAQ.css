@@ -15,8 +15,13 @@
 /* ── Each accordion row ── */
 .faq-item {
   border-top: 1px solid var(--line);
-  padding: 24px 0 20px;
-  transition: padding 0.3s ease;
+  padding: 24px 12px 20px;
+  border-radius: 12px;
+  transition: padding 0.3s ease, background 0.25s ease;
+}
+
+.faq-item:hover {
+  background: rgba(255, 255, 255, 0.02);
 }
 
 .faq-item:last-child {
@@ -24,7 +29,8 @@
 }
 
 .faq-item--open {
-  padding: 28px 0 32px;
+  padding: 28px 16px 32px;
+  background: rgba(255, 255, 255, 0.03);
   opacity: 1;
   transform: none;
 }
@@ -88,25 +94,25 @@
 
 .faq-item--open .faq-toggle,
 .faq-item--open .faq-row:hover .faq-toggle {
-  background: #ffffff;
+  background: var(--lime, #d8ff4f);
   color: #080808;
-  border-color: #ffffff;
+  border-color: var(--lime, #d8ff4f);
 }
 
 /* ── Answer — always visible, style changes on open ── */
 .faq-answer {
   margin: 8px 0 0 56px;   /* always indented under question */
   font-size: 14px;
-  color: #666460;
+  color: #827f79;
   line-height: 1.55;
   max-width: 600px;
   transition: font-size 0.3s ease, color 0.3s ease, margin-top 0.3s ease;
 }
 
 .faq-item--open .faq-answer {
-  font-size: 17px;
-  color: #a0a09a;
-  margin-top: 20px;
+  font-size: 16.5px;
+  color: #d4d1cb;
+  margin-top: 18px;
 }
 
 /* ── Responsive ── */
