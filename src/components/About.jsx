@@ -56,7 +56,7 @@ export default function About() {
 
             <div className="about-meta-item">
               <span className="about-meta-label">Degree</span>
-              <span className="about-meta-value">B.Tech IT · 9.64</span>
+              <span className="about-meta-value">B.Tech IT · 9.63</span>
             </div>
           </div>
 
@@ -97,7 +97,7 @@ export default function About() {
 
           <div className="about-highlights reveal" style={{ '--delay': '200ms' }}>
             <div className="about-highlight-card">
-              <span className="highlight-value">9.64</span>
+              <span className="highlight-value">9.63</span>
               <span className="highlight-label">B.Tech IT CGPA</span>
               <span className="highlight-sub">Out of 10 · 2022–2026</span>
             </div>
