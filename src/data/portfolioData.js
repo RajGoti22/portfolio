@@ -69,7 +69,7 @@ export const experience = [
     skills: 'React.js, React Router, e-commerce flows, REST APIs',
   },
   {
-    period: 'Jun 2022 - Jan 2024',
+    period: 'Jun 2022 - Jan 2023',
     role: 'UI/UX Graphics Designer Trainee',
     company: 'BeetonZ Infotech - Surat',
     skills: 'Figma, wireframes, prototypes, brand systems',
@@ -80,7 +80,7 @@ export const education = [
   {
     period: '2022 - 2026',
     degree: 'Bachelor of Technology',
-    score: 'Information Technology - CGPA 9.64 / 10',
+    score: 'Information Technology - CGPA 9.63 / 10',
     institution: 'Sarvajanik College of Engineering and Technology - Surat',
   },
   {
